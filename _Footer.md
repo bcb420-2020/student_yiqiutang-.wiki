@@ -1,6 +1,0 @@
-
-<!-- Category and Footer -->
-
-----
-
-<!-- END -->
