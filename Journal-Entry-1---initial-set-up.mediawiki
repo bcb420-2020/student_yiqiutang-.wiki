@@ -17,7 +17,18 @@ __TOC__
 
 == Progress ==
 :1. submit issue in the assigned pages with my github name so that I can be added to the bcb420 repository
-:2. set up my student wiki page
+:2. set up my student wiki page to include some basic info
+:3. added links to my wiki and repo to the main student wiki page
+:4. downloaded and installed docker 
 
-  
+::git clone https://github.com/docker/doodle.git
+::cd doodle/cheers2019 && docker build -t yiqiut/cheers2019 .
+::docker run -it --rm yiqiut/cheers2019
+::docker login && docker push yiqiut/cheers2019
 
+:5. create a docker image
+
+::i. first i create a file called Dockerfile from the bcb420 Dockerfile (in newly created folder: bcb420(mkdir command))
+::ii. (terminal) go to bcb420 folder(cd command), execute command: docker build . to create the docker image (this step takes some time)
+::iii. image is successfully created; check with command: docker image
+::: see bioconductor/release_core2 under the REPOSITORY
