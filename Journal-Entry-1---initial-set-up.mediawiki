@@ -46,9 +46,3 @@ __TOC__
 :1. https://codefresh.io/docker-tutorial/build-docker-image-dockerfiles/
 :2. https://blog.csdn.net/leo15561050003/article/details/71274718
 
-
-<!-- Category and Footer -->
-
-----
-
-<!-- END -->
