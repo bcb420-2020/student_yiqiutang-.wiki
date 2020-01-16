@@ -12,4 +12,4 @@ __TOC__
 =Journal Entries=
 * [[Journal Entry 1]]
 
-=Insight=
+=Insights=
