@@ -10,6 +10,6 @@ __TOC__
 *Link to course Repo: https://github.com/bcb420-2020/student_yiqiutang-
 
 =Journal Entries=
-* [[Journal Entry 1]]
+* [[Journal Entry 1 - initial set up]]
 
 =Insights=
