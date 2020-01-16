@@ -26,9 +26,23 @@ __TOC__
 ::docker run -it --rm yiqiut/cheers2019
 ::docker login && docker push yiqiut/cheers2019
 
-:5. create a docker image
+:5. create a new image from bcb420 Dockerfile
 
 ::i. first i create a file called Dockerfile from the bcb420 Dockerfile (in newly created folder: bcb420(mkdir command))
 ::ii. (terminal) go to bcb420 folder(cd command), execute command: docker build . to create the docker image (this step takes some time)
 ::iii. image is successfully created; check with command: docker image
 ::: see bioconductor/release_core2 under the REPOSITORY
+
+:6. create a new container from bcb420 Dockerfile
+:: I used this command: docker create --name y420D -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9
+:: to check whether container is successfully created, use command: docker ps -a
+:: able to see my docker name: y420D and in front of it says: Created
+
+== Conclusion and Outlook ==
+* Docker is a great platform that allows us to create environments to run bioinformatics pipelines. However it does cost some time for me to get it set up and understand how to properly use it. 
+* Next: prepare for the quiz: study and review from preparatory materials, study from the mock quiz
+
+== References ==
+:1. https://codefresh.io/docker-tutorial/build-docker-image-dockerfiles/
+:2. https://blog.csdn.net/leo15561050003/article/details/71274718
+
