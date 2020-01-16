@@ -1,0 +1,23 @@
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+= Initial set up =
+
+== Objective ==
+:1. Set up my own bcb420 repository in the organization, so that all my journal entries, assignments, documentations and insights can be stored in the repository.
+:2. docker set up (download & install, create new image & container)
+
+: Time estimated: 4 h
+: Time taken 4 h
+: Date started: 2020-01-15
+: Date completed: 2020-1-16
+
+== Progress ==
+:1. submit issue in the assigned pages with my github name so that I can be added to the bcb420 repository
+:2. set up my student wiki page
+
+  
+
