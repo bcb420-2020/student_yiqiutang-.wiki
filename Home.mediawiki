@@ -7,7 +7,7 @@ __TOC__
 =My Info=
 * Name: Yiqiu Tang
 * Github Handle: yiqiutang
-*Link to course Repo: 
+*Link to course Repo: https://github.com/bcb420-2020/student_yiqiutang-
 
 =Journal Entries=
 * [[Journal Entry 1]]
