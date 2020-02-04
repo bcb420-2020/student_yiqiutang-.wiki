@@ -8,6 +8,7 @@ __TOC__
 * Name: Yiqiu Tang
 * Github Handle: yiqiutang
 *Link to course Repo: https://github.com/bcb420-2020/student_yiqiutang-
+*Link to a1 html notebook: https://github.com/bcb420-2020/student_yiqiutang-/blob/master/a1.html
 
 =Journal Entries=
 * [[Journal Entry 1 - initial set up]]
