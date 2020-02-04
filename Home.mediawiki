@@ -12,5 +12,6 @@ __TOC__
 
 =Journal Entries=
 * [[Journal Entry 1 - initial set up]]
-
+* [[Journal Entry 2 - preparatory materials]]
+* [[Journal Entry 3 - assignment 1]]
 =Insights=
